@@ -1,6 +1,6 @@
 ---
 title: Crockpot White Chicken Chili
-image: crockpot-white-chicken-chili.png
+image: crockpot-white-chicken-chili.jpg
 tags: Dinner
 category: Dinner
 yield: 8 Servings
