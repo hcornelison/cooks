@@ -15,13 +15,12 @@ ingredients:
 - 2 1/2 Cups Chicken Stock
 - 1 Small Yellow Onion, finely diced
 - 5 Cloves Garlic, minced
-- 1 Jalapeño, seeded and finely diced, optional
 - 1 Tablespoon Olive Oil
 - 1 Tablespoon Italian Seasoning
 - 1 Tablespoon Ground Cumin
 - 1 1/2 teaspoons Salt
 - 1 1/2 teaspoons Paprika
-- 4 oz Reduced-Fat Cream Cheese, softened
+- 4 oz Cream Cheese, softened
 - 1/2 Cup Cilantro, chopped, optional
 - Shredded cheese, tortilla strips, and sour cream for topping
 
