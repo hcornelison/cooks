@@ -9,7 +9,7 @@ cooktime: 3 to 6 Hours
 
 ingredients:
 - 2 Pounds Boneless, Skinless Chicken Breast
-- 2 Cans (15 oz) White Beans, drained and rinsed
+- 3 Cans (15 oz) White Beans, drained and rinsed
 - 2 Cans (4 oz) Diced Green Chiles
 - 1 1/4 Cups Frozen Corn
 - 2 1/2 Cups Chicken Stock
@@ -21,7 +21,7 @@ ingredients:
 - 1 1/2 teaspoons Salt
 - 1 1/2 teaspoons Paprika
 - 4 oz Cream Cheese, softened
-- 1/2 Cup Cilantro, chopped, optional
+- 3/4 Cup Cilantro, chopped, optional
 - Shredded cheese, tortilla strips, and sour cream for topping
 
 directions:
