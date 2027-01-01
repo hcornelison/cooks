@@ -1,5 +1,5 @@
 ---
-title: Crockpot White Chicken Chili
+title: Cilantro Chicken Soup
 image: crockpot-white-chicken-chili.jpg
 tags: Dinner
 category: Dinner
@@ -9,7 +9,7 @@ cooktime: 3 to 6 Hours
 
 ingredients:
 - 2 Pounds Boneless, Skinless Chicken Breast
-- 2 Cans (15 oz) White Beans, drained and rinsed
+- 3 Cans (15 oz) White Beans, drained and rinsed
 - 2 Cans (4 oz) Diced Green Chiles
 - 1 1/4 Cups Frozen Corn
 - 2 1/2 Cups Chicken Stock
@@ -21,13 +21,13 @@ ingredients:
 - 1 1/2 teaspoons Salt
 - 1 1/2 teaspoons Paprika
 - 4 oz Cream Cheese, softened
-- 1/2 Cup Cilantro, chopped, optional
+- 3/4 Cup Cilantro, chopped, optional
 - Shredded cheese, tortilla strips, and sour cream for topping
 
 directions:
 - Add everything except the cream cheese and cilantro to the slow cooker and stir.
 - Cover and cook on low 5 to 6 hours or high 3 to 4 hours, until the chicken reaches 165 Degrees.
-- Take out the chicken. Partly blend about a third of the chili with an immersion blender (or pulse a few scoops in a blender and return them).
+- Take out the chicken. Partly blend about a third of the soup with an immersion blender (or pulse a few scoops in a blender and return them).
 - Shred the chicken with two forks and return it to the pot.
 - Stir in the cream cheese and cilantro until melted and combined.
 - Serve with your favorite toppings.
